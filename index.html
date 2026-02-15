@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Мобильный интерфейс</title>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles/style.css">
+        <link rel="stylesheet" href="styles/mobile.css" media="screen and (max-width: 1024px)">
+    </head>
+    <body>
+        <header class="header">
+            <div class="container">
+                <div class="header__inner">
+                    <a href="#" class="logo">
+                        <img src="favicon.ico" alt="Логотип" width="120" height="40">
+                    </a>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">
+                        <span class="menu-toggle__line"></span>
+                        <span class="menu-toggle__line"></span>
+                        <span class="menu-toggle__line"></span>
+                    </button>
+                    <nav class="nav" id="mainNav">
+                        <ul class="nav__list">
+                            <li class="nav__item"><a href="#" class="nav__link active">Главная</a></li>
+                            <li class="nav__item"><a href="#" class="nav__link">О проекте</a></li>
+                            <li class="nav__item"><a href="#" class="nav__link">Услуги</a></li>
+                            <li class="nav__item"><a href="#" class="nav__link">Портфолио</a></li>
+                            <li class="nav__item"><a href="#" class="nav__link">Контакты</a></li>
+                        </ul>
+                    </nav>
+                    <button class="btn btn--primary header__cta">
+                        Заказать
+                    </button>
+                </div>
+            </div>
+        </header>
+        <main class="main">
+            <div class="container">
+                <h1>Добро пожаловать на сайт</h1>
+                <p>Прокрутите вниз, чтобы увидеть кнопку «Наверх»</p>
+                <div style="height: 1500px; background: #f9f9f9; margin: 40px 0; padding: 20px; border-radius: 8px;">
+                    Пример контента для прокрутки
+                </div>
+            </div>
+        </main>
+        <button class="scroll-top" id="scrollTop" aria-label="Наверх">
+            ↑
+        </button>
+        <script src="scripts/menu.js"></script>
+    </body>
+</html>
